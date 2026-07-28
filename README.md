@@ -1,2 +1,4 @@
 # project-firststep-demo
-This is my first GIT Repository
+This is my first Git Repository
+Author -- Soumen Debnath
+
